@@ -11,7 +11,8 @@ An AI-powered application that identifies monuments from images and geographic l
 
 
 🧠 Models Used
-ModelRoleSizellavaVisual recognition — analyzes the uploaded image to identify the monument~4.5 GBmistralLanguage chatbot — answers follow-up questions about the monument~4.1 GB
+ModelRoleSizellavaVisual recognition — analyzes the uploaded image to identify the monument
+mistral Language chatbot — answers follow-up questions about the monument
 Both models are served locally via Ollama.
 
 📁 Project Structure
