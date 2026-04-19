@@ -1,0 +1,6 @@
+ollama
+streamlit
+pandas
+numpy
+pillow
+scikit-learn
